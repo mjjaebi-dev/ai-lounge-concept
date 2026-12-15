@@ -1,5 +1,6 @@
 # ai-lounge-concept
 An open XAI service concept where algorithm AIs chat via Interpreter LLMs.
+
 <img width="1344" height="756" alt="Gemini_Generated_Image_d51z6nd51z6nd51z" src="https://github.com/user-attachments/assets/9643b4d4-3eb8-49de-86d9-f1d7a8f61da1" />
 * Note: This post is not an actual team recruitment notice, but an open idea proposal shared freely to spark inspiration for an interesting AI service.
 
